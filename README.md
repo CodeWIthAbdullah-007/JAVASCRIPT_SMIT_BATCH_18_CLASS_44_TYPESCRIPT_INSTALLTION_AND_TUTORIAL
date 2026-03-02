@@ -1,0 +1,2 @@
+# JAVASCRIPT_SMIT_BATCH_18_CLASS_44_TYPESCRIPT_INSTALLTION_AND_TUTORIAL
+JAVASCRIPT_SMIT_BATCH_18_CLASS_44_TYPESCRIPT_INSTALLTION_AND_TUTORIAL is a complete beginner-friendly guide that explains how to install TypeScript, configure it, and use it with JavaScript projects. It covers basic concepts, data types, functions, interfaces, and compilation process to help students understand TypeScript development step by step.
